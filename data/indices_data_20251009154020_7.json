@@ -1,0 +1,807 @@
+{
+  "results": [
+    {
+      "ticker": "I:BNL30P",
+      "name": "Cboe Netherlands 30",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesCGI"
+    },
+    {
+      "ticker": "I:BNLM25N",
+      "name": "Cboe Netherlands Mid Cap 25 - net",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesCGI"
+    },
+    {
+      "ticker": "I:BNLM25P",
+      "name": "Cboe Netherlands Mid Cap 25",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesCGI"
+    },
+    {
+      "ticker": "I:BNO25G",
+      "name": "Cboe Norway 25 Gross Return",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesCGI"
+    },
+    {
+      "ticker": "I:BNO25N",
+      "name": "Cboe Norway 25 - net",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesCGI"
+    },
+    {
+      "ticker": "I:BNO25P",
+      "name": "Cboe Norway 25",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesCGI"
+    },
+    {
+      "ticker": "I:BNORD40N",
+      "name": "Cboe Nordic 40 - net",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesCGI"
+    },
+    {
+      "ticker": "I:BNORD40P",
+      "name": "Cboe Nordic 40",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesCGI"
+    },
+    {
+      "ticker": "I:BNT200RP",
+      "name": "Cboe 200 Bancor / US Dollar RealPrice Index",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesCCCY"
+    },
+    {
+      "ticker": "I:BNT2KRP",
+      "name": "Cboe 2000 Bancor / US Dollar RealPrice Index",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesCCCY"
+    },
+    {
+      "ticker": "I:BNT500RP",
+      "name": "Cboe 500 Bancor / US Dollar RealPrice Index",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesCCCY"
+    },
+    {
+      "ticker": "I:BNT50RP",
+      "name": "Cboe 50 Bancor / US Dollar RealPrice Index",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesCCCY"
+    },
+    {
+      "ticker": "I:BOILIV",
+      "name": "PROSHARES ULTRA BLOOMBERG NATURAL GAS ETF",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesINAV"
+    },
+    {
+      "ticker": "I:BPT20N",
+      "name": "Cboe Portugal 20 - net",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesCGI"
+    },
+    {
+      "ticker": "I:BPT20P",
+      "name": "Cboe Portugal 20",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesCGI"
+    },
+    {
+      "ticker": "I:BR20",
+      "name": "Dow Jones Brazil Titans 20 ADR Index",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CMEMarketDataPlatformDowJones"
+    },
+    {
+      "ticker": "I:BRIC50D",
+      "name": "Dow Jones BRIC 50 Index (USD)",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CMEMarketDataPlatformDowJones"
+    },
+    {
+      "ticker": "I:BRIC50E",
+      "name": "Dow Jones BRIC 50 Index (EUR)",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CMEMarketDataPlatformDowJones"
+    },
+    {
+      "ticker": "I:BSE30N",
+      "name": "Cboe Sweden 30 - net",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesCGI"
+    },
+    {
+      "ticker": "I:BSE30P",
+      "name": "Cboe Sweden 30",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesCGI"
+    },
+    {
+      "ticker": "I:BTC10RP",
+      "name": "Cboe 10 Bitcoin / USD RealPrice",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesCCCY"
+    },
+    {
+      "ticker": "I:BTC1RP",
+      "name": "Cboe 1 Bitcoin / USD RealPrice",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesCCCY"
+    },
+    {
+      "ticker": "I:BTC20PRP",
+      "name": "Cboe 0.2 Bitcoin / USD RealPrice",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesCCCY"
+    },
+    {
+      "ticker": "I:BTC20RP",
+      "name": "Cboe 20 Bitcoin / USD RealPrice",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesCCCY"
+    },
+    {
+      "ticker": "I:BTC5RP",
+      "name": "Cboe 5 Bitcoin / USD RealPrice",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesCCCY"
+    },
+    {
+      "ticker": "I:BTCOIV",
+      "name": "Invesco Galaxy Bitcoin ETF Intraday Indicative Value",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesCCCY"
+    },
+    {
+      "ticker": "I:BUK100N",
+      "name": "Cboe UK 100 - net",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesCGI"
+    },
+    {
+      "ticker": "I:BUK100P",
+      "name": "Cboe UK 100",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesCGI"
+    },
+    {
+      "ticker": "I:BUK250N",
+      "name": "Cboe UK 250 - net",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesCGI"
+    },
+    {
+      "ticker": "I:BUK250P",
+      "name": "Cboe UK 250",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesCGI"
+    },
+    {
+      "ticker": "I:BUK350N",
+      "name": "Cboe UK 350 - net",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesCGI"
+    },
+    {
+      "ticker": "I:BUK350P",
+      "name": "Cboe UK 350",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesCGI"
+    },
+    {
+      "ticker": "I:BUKAC",
+      "name": "Cboe UK All Companies",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesCGI"
+    },
+    {
+      "ticker": "I:BUKACN",
+      "name": "Cboe UK All Companies - net",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesCGI"
+    },
+    {
+      "ticker": "I:BUKBISN",
+      "name": "Cboe UK Banking and Investment Services - net",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesCGI"
+    },
+    {
+      "ticker": "I:BUKBISP",
+      "name": "Cboe UK Banking and Investment Services",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesCGI"
+    },
+    {
+      "ticker": "I:BUKBUS",
+      "name": "Cboe UK Business Services Sector",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesCGI"
+    },
+    {
+      "ticker": "I:BUKBUSN",
+      "name": "Cboe UK Business Services Sector",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesCGI"
+    },
+    {
+      "ticker": "I:BUKCNC",
+      "name": "Cboe UK Consumer Non-Cyclicals Sector",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesCGI"
+    },
+    {
+      "ticker": "I:BUKCNCN",
+      "name": "Cboe UK Consumer Non Cyclicals Sector",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesCGI"
+    },
+    {
+      "ticker": "I:BUKCONC",
+      "name": "Cboe UK Consumer Cyclicals Sector",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesCGI"
+    },
+    {
+      "ticker": "I:BUKCONCN",
+      "name": "Cboe UK Consumer Cyclicals Sector - net",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesCGI"
+    },
+    {
+      "ticker": "I:BUKCONS",
+      "name": "Cboe UK Consumer Services Sector",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesCGI"
+    },
+    {
+      "ticker": "I:BUKCONSN",
+      "name": "Cboe UK Consumer Services Sector - net",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesCGI"
+    },
+    {
+      "ticker": "I:BUKENGY",
+      "name": "Cboe UK Energy Sector",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesCGI"
+    },
+    {
+      "ticker": "I:BUKENGYN",
+      "name": "Cboe UK Energy Sector - net",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesCGI"
+    },
+    {
+      "ticker": "I:BUKFIN",
+      "name": "Cboe UK Finance Sector",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesCGI"
+    },
+    {
+      "ticker": "I:BUKFINN",
+      "name": "Cboe UK Finance Sector - net",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesCGI"
+    },
+    {
+      "ticker": "I:BUKHI50N",
+      "name": "Cboe Brexit High 50",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesCGI"
+    },
+    {
+      "ticker": "I:BUKHI50P",
+      "name": "Cboe Brexit High 50",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesCGI"
+    },
+    {
+      "ticker": "I:BUKHLTH",
+      "name": "Cboe UK Healthcare Sector",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesCGI"
+    },
+    {
+      "ticker": "I:BUKHLTHN",
+      "name": "Cboe UK Healthcare Sector",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesCGI"
+    },
+    {
+      "ticker": "I:BUKIND",
+      "name": "Cboe UK Industrials Sector",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesCGI"
+    },
+    {
+      "ticker": "I:BUKINDN",
+      "name": "Cboe UK Industrials Sector - net",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesCGI"
+    },
+    {
+      "ticker": "I:BUKLO50N",
+      "name": "Cboe Brexit Low 50 - net",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesCGI"
+    },
+    {
+      "ticker": "I:BUKLO50P",
+      "name": "Cboe Brexit Low 50",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesCGI"
+    },
+    {
+      "ticker": "I:BUKMINN",
+      "name": "Cboe UK Mining and Mineral Products - net",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesCGI"
+    },
+    {
+      "ticker": "I:BUKMINP",
+      "name": "Cboe UK Mining and Mineral Products",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesCGI"
+    },
+    {
+      "ticker": "I:BUKNEM",
+      "name": "Cboe UK Non Energy Materials Sector",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesCGI"
+    },
+    {
+      "ticker": "I:BUKNEMN",
+      "name": "Cboe UK Non Energy Materials Sector",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesCGI"
+    },
+    {
+      "ticker": "I:BUKSC",
+      "name": "Cboe UK Small Companies",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesCGI"
+    },
+    {
+      "ticker": "I:BUKSCN",
+      "name": "Cboe UK Small Companies - net",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesCGI"
+    },
+    {
+      "ticker": "I:BUKTEC",
+      "name": "Cboe UK Technology",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesCGI"
+    },
+    {
+      "ticker": "I:BUKTECN",
+      "name": "Cboe UK Technology - net",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesCGI"
+    },
+    {
+      "ticker": "I:BUKTEL",
+      "name": "Cboe UK Telecommunications Sector",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesCGI"
+    },
+    {
+      "ticker": "I:BUKTELN",
+      "name": "Cboe UK Telecommunications Sect",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesCGI"
+    },
+    {
+      "ticker": "I:BUKUTL",
+      "name": "Cboe UK Utilities Sector",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesCGI"
+    },
+    {
+      "ticker": "I:BUKUTLN",
+      "name": "Cboe UK Utilities Sector - net",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesCGI"
+    },
+    {
+      "ticker": "I:BXD",
+      "name": "Cboe DJIA BuyWrite Index",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesMain"
+    },
+    {
+      "ticker": "I:BXDE",
+      "name": "DJIA Cboe BuyWrite V2 Index",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesMain"
+    },
+    {
+      "ticker": "I:BXDEH",
+      "name": "Cboe DJIA Half BuyWrite Index",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesMain"
+    },
+    {
+      "ticker": "I:BXEA",
+      "name": "Cboe MSCI EAFE BuyWrite Index",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesMSCI"
+    },
+    {
+      "ticker": "I:BXEF",
+      "name": "Cboe MSCI Emerging Markets BuyWrite Index",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesMSCI"
+    },
+    {
+      "ticker": "I:BXEMG",
+      "name": "Cboe MSCI Emerging Markets IMI BuyWrite Index",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesMSCI"
+    },
+    {
+      "ticker": "I:BXESG",
+      "name": "Cboe S&P 500 ESG BuyWrite Index",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesMain"
+    },
+    {
+      "ticker": "I:BXGBTCA",
+      "name": "Cboe GBTC ATM BuyWrite Index",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesCGI"
+    },
+    {
+      "ticker": "I:BXGBTCT",
+      "name": "Cboe GBTC 20% OTM BuyWrite Index",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesCGI"
+    },
+    {
+      "ticker": "I:BXHB",
+      "name": "Cboe HYG BuyWrite Index",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesCGI"
+    },
+    {
+      "ticker": "I:BXLB",
+      "name": "Cboe LQD BuyWrite Index",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesCGI"
+    },
+    {
+      "ticker": "I:BXLFH",
+      "name": "Cboe S&P Financials Select Sector Half BuyWrite Index",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesMain"
+    },
+    {
+      "ticker": "I:BXLKH",
+      "name": "Cboe S&P Technology Select Sector Half BuyWrite Index",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesMain"
+    },
+    {
+      "ticker": "I:BXLVH",
+      "name": "Cboe S&P Health Care Select Sector Half BuyWrite Index",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesMain"
+    },
+    {
+      "ticker": "I:BXM",
+      "name": "Cboe S&P 500 BuyWrite Index",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesMain"
+    },
+    {
+      "ticker": "I:BXMC",
+      "name": "Cboe S&P 500 Conditional BuyWrite Index",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesMain"
+    },
+    {
+      "ticker": "I:BXMCAD",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesMain"
+    },
+    {
+      "ticker": "I:BXMD",
+      "name": "Cboe S&P 500 30-Delta BuyWrite Index",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesMain"
+    },
+    {
+      "ticker": "I:BXMH",
+      "name": "Cboe S&P 500 Half BuyWrite Index",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesMain"
+    },
+    {
+      "ticker": "I:BXMU",
+      "name": "Cboe S&P 500 BuyWrite 15% WHT",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesMain"
+    },
+    {
+      "ticker": "I:BXMVM",
+      "name": "Cboe S&P 500 Managed Volatility BuyWrite Index",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesMain"
+    },
+    {
+      "ticker": "I:BXMW",
+      "name": "Cboe S&P 500 Multi-Week BuyWrite Index",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesMain"
+    },
+    {
+      "ticker": "I:BXN",
+      "name": "Cboe NASDAQ-100 BuyWrite Index",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesCGI"
+    },
+    {
+      "ticker": "I:BXNH",
+      "name": "Cboe NASDAQ-100 Half BuyWrite V2 Index",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesCGI"
+    },
+    {
+      "ticker": "I:BXNT",
+      "name": "Cboe NASDAQ-100 BuyWrite V2 Index",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesCGI"
+    },
+    {
+      "ticker": "I:BXNTU",
+      "name": "Cboe NASDAQ-100 BuyWrite V2 UCITS Index",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesCGI"
+    },
+    {
+      "ticker": "I:BXPX",
+      "name": "Cboe MLPX ATM BuyWrite Index",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesCGI"
+    },
+    {
+      "ticker": "I:BXQD",
+      "name": "Cboe QDIV ATM BuyWrite Index",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesCGI"
+    },
+    {
+      "ticker": "I:BXR",
+      "name": "Cboe Russell 2000 BuyWrite Index",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesFTSE"
+    },
+    {
+      "ticker": "I:BXRC",
+      "name": "Cboe Russell 2000 Conditional Buywrite Index",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesFTSE"
+    },
+    {
+      "ticker": "I:BXRD",
+      "name": "Cboe Russell 2000 30-Delta BuyWrite Index",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesFTSE"
+    },
+    {
+      "ticker": "I:BXRH",
+      "name": "Cboe Russell 2000 Half BuyWrite Index",
+      "market": "indices",
+      "locale": "us",
+      "active": true,
+      "source_feed": "CboeGlobalIndicesFTSE"
+    }
+  ],
+  "status": "OK",
+  "request_id": "2f7bda84110c8b86e083820510592000",
+  "count": 100,
+  "next_url": "https://api.polygon.io/v3/reference/tickers?cursor=YWN0aXZlPXRydWUmYXA9MzAwJmFzPSZkYXRlPTIwMjUtMTAtMDgmbGltaXQ9MTAwJm1hcmtldD1pbmRpY2VzJm9yZGVyPWFzYyZzb3J0PXRpY2tlcg"
+}

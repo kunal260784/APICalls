@@ -1,0 +1,42 @@
+api:
+  base_url: https://api.polygon.io/v3/reference/tickers
+  key: hruAUBk8Gw4BSPLEYyBmNndCxVgzOKci
+  limit: 100
+  page_param: 3
+  processes: 1
+  retry_attempts: 3
+  timeout: 90
+  version: v1
+market:
+- active: true
+  dailyFileCount: 5
+  description: Stock market data
+  fileName: stocks_data
+  filedate: '2025-10-08'
+  indicator: stocks
+  name: stocks
+  pageStart: 6
+- active: true
+  dailyFileCount: 5
+  description: Cryptocurrency market data
+  fileName: crypto_data
+  filedate: '2025-10-08'
+  indicator: crypto
+  name: crypto
+  pageStart: 6
+- active: true
+  dailyFileCount: 5
+  description: Foreign exchange market data
+  fileName: forex_data
+  filedate: '2025-10-08'
+  indicator: fx
+  name: forex
+  pageStart: 6
+- active: true
+  dailyFileCount: 5
+  description: Market indices data
+  fileName: indices_data
+  filedate: '2025-10-08'
+  indicator: indices
+  name: indices
+  pageStart: 6
